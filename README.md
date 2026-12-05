@@ -6,10 +6,21 @@ I am a passionate **Software Developer** from East Java, Indonesia, with hands-o
 
 ### 🛠️ Tech Stack & Tools
 
-- **Mobile Development:** Kotlin (Android)
-- **Web Development:** JavaScript, React, PHP, Laravel, Blade, HTML5, CSS3
-- **Desktop Development:** C# (.NET)
-- **Tools & Version Control:** Git, GitHub, Android Studio, Visual Studio, VS Code
+**Languages & Frameworks**  
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Tools & Platforms**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
@@ -25,3 +36,4 @@ I am a passionate **Software Developer** from East Java, Indonesia, with hands-o
 ### 📊 GitHub Stats
 
 ![Jolaangg's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jolang2312&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jolang2312&layout=compact&theme=radical)
