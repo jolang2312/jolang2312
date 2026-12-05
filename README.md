@@ -11,7 +11,7 @@ I am a **Software Engineering student at SMKN 1 Kepanjen (2025–2028)** from Ea
 - 🖥️ **Desktop Business Solutions:** C# (.NET) & Microsoft SQL Server
 - 📱 **Native Android Development:** Kotlin, Android SDK & REST API Integration
 - 🌐 **Full-Stack Web & APIs:** React, TypeScript, JavaScript, PHP & Laravel
-- 🗄️ **Database & System Architecture:** PostgreSQL, MySQL, SQL Server & Supabase
+- 🗄️ **Database & System Architecture:** PostgreSQL, MySQL, SQL Server, Supabase & Draw.io
 
 ---
 
@@ -40,6 +40,7 @@ I am a **Software Engineering student at SMKN 1 Kepanjen (2025–2028)** from Ea
 **Tools & Platforms**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
@@ -52,6 +53,7 @@ I am a **Software Engineering student at SMKN 1 Kepanjen (2025–2028)** from Ea
 - **[kas-backend](https://github.com/jolang2312/kas-backend)** — Backend REST API and web dashboard for cash management system built with Laravel & Blade.
 - **[Esemkofi](https://github.com/jolang2312/Esemkofi)** — Android coffee shop ordering and management mobile application built with Kotlin.
 - **Gawean & Quizinaja** — Mobile service marketplace (Kotlin) and interactive desktop quiz & assessment application (C# .NET & SQL Server).
+- **System Architecture & ERD Blueprints (Draw.io)** — Software architecture diagrams, normalized ERD schemas, and business process flowcharts created with Draw.io.
 
 ---
 
