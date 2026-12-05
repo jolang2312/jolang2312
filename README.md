@@ -1,6 +1,6 @@
 ### Hi there, I'm Jolaangg 👋
 
-I am a **Software Engineering student at SMKN 1 Kepanjen (2025–2028)** from East Java, Indonesia, currently preparing for **Bootcamp LKS UBIG 2027** in the **IT Software Solutions for Business** track. I specialize in building end-to-end business applications across **Desktop (C# .NET & Python Tkinter)**, **Backend REST APIs (ASP.NET Core & Laravel)**, **Mobile Apps (Kotlin, Jetpack Compose & Flutter)**, and **Full-Stack Web (React & TypeScript)**.
+I am a **Software Developer** from East Java, Indonesia, focusing on **IT Software Solutions for Business**. I specialize in building end-to-end business applications across **Desktop (C# .NET & Python Tkinter)**, **Backend REST APIs (ASP.NET Core & Laravel)**, **Mobile Apps (Kotlin, Jetpack Compose & Flutter)**, and **Full-Stack Web (React & TypeScript)**.
 
 🌐 **Portfolio Website:** [jolaangg-portfolio.vercel.app](https://jolaangg-portfolio.vercel.app/)
 
