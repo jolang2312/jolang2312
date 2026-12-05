@@ -1,40 +1,39 @@
-# 💰 Kas Management System — Frontend (React)
+### Hi there, I'm Jolaangg 👋
 
-A modern, responsive web application for tracking cash flow, managing income and expense records, viewing monthly financial matrices, and storing transaction receipts in real time.
-
-🔗 **Live Demo:** [kas-frontend-react.vercel.app](https://kas-frontend-react.vercel.app)
+I am a passionate **Software Developer** from East Java, Indonesia, with hands-on experience building mobile, desktop, and web applications. I enjoy turning ideas into practical digital solutions and solving real-world problems through clean and functional code.
 
 ---
 
-## ✨ Key Features
+### 🛠️ Tech Stack & Tools
 
-- **Real-Time Financial Dashboard:** Monitor total balance, income, and expenses with live data synchronization.
-- **Monthly Financial Matrix:** Structured monthly overview to track cash flow patterns across categories.
-- **Cash Flow Management (CRUD):** Create, view, update, and delete daily income and expense transactions.
-- **Receipt Storage:** Upload and attach digital receipts directly to transaction records.
-- **Mobile-Optimized UI:** Responsive, lightweight interface built for smooth performance on both desktop and mobile devices.
+**Languages & Frameworks**  
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
----
-
-## 🛠️ Tech Stack
-
-- **Frontend:** React, JavaScript (ES6+), Vite, HTML5, CSS3
-- **Deployment:** Vercel
-- **Backend / Database:** [kas-backend](https://github.com/jolang2312/kas-backend) & Realtime Cloud Storage
-
----
-
-## 📸 Screenshots
-
-| Dashboard Overview | Transactions & Monthly Matrix |
-| :---: | :---: |
-| ![Dashboard](./screenshots/dashboard.png) | ![Transactions](./screenshots/transactions.png) |
+**Tools & Platforms**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
-## 🚀 Installation & How to Run
+### 🚀 Featured Projects
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/jolang2312/kas-frontend-react.git](https://github.com/jolang2312/kas-frontend-react.git)
-   cd kas-frontend-react
+- **[kas-frontend-react](https://github.com/jolang2312/kas-frontend-react)** — Modern frontend web application for cash flow and financial tracking built with React.
+- **[kas-backend](https://github.com/jolang2312/kas-backend)** — Backend REST API and web dashboard for cash management system built with Laravel & Blade.
+- **[Esemkofi](https://github.com/jolang2312/Esemkofi)** — Android coffee shop ordering and management mobile application built with Kotlin.
+- **Gawean & Quizinaja** — Desktop and mobile applications built with Kotlin and C#, featuring interactive quiz workflows and practical service tools.
+
+---
+
+### 📊 GitHub Stats
+
+![Jolaangg's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jolang2312&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jolang2312&layout=compact&theme=radical)
