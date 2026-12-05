@@ -1,6 +1,17 @@
 ### Hi there, I'm Jolaangg 👋
 
-I am a passionate **Software Developer** from East Java, Indonesia, with hands-on experience building mobile, desktop, and web applications. I enjoy turning ideas into practical digital solutions and solving real-world problems through clean and functional code.
+I am a **Software Engineering student at SMKN 1 Kepanjen (2025–2028)** from East Java, Indonesia, currently preparing for **Bootcamp LKS UBIG 2027** in the **IT Software Solutions for Business** track. I specialize in building end-to-end business applications across **Desktop (C#)**, **Android Mobile (Kotlin)**, and **Full-Stack Web (React, TypeScript & Laravel)**.
+
+🌐 **Portfolio Website:** [jolaangg-portfolio.vercel.app](https://jolaangg-portfolio.vercel.app/)
+
+---
+
+### 🎯 Focus Areas — IT Software Solutions for Business
+
+- 🖥️ **Desktop Business Solutions:** C# (.NET) & Microsoft SQL Server
+- 📱 **Native Android Development:** Kotlin, Android SDK & REST API Integration
+- 🌐 **Full-Stack Web & APIs:** React, TypeScript, JavaScript, PHP & Laravel
+- 🗄️ **Database & System Architecture:** PostgreSQL, MySQL, SQL Server & Supabase
 
 ---
 
@@ -12,6 +23,7 @@ I am a passionate **Software Developer** from East Java, Indonesia, with hands-o
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -29,20 +41,21 @@ I am a passionate **Software Developer** from East Java, Indonesia, with hands-o
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
 ### 🚀 Featured Projects
 
-- **[kas-frontend-react](https://github.com/jolang2312/kas-frontend-react)** — Modern frontend web application for cash flow and financial tracking built with React.
+- **[kas-frontend-react](https://github.com/jolang2312/kas-frontend-react)** — Modern responsive web application for real-time cash flow tracking, monthly financial matrices, and digital receipt storage built with React.
 - **[kas-backend](https://github.com/jolang2312/kas-backend)** — Backend REST API and web dashboard for cash management system built with Laravel & Blade.
 - **[Esemkofi](https://github.com/jolang2312/Esemkofi)** — Android coffee shop ordering and management mobile application built with Kotlin.
-- **Gawean & Quizinaja** — Desktop and mobile applications built with Kotlin and C#, featuring interactive quiz workflows and practical service tools.
+- **Gawean & Quizinaja** — Mobile service marketplace (Kotlin) and interactive desktop quiz & assessment application (C# .NET & SQL Server).
 
 ---
 
 ### 📊 GitHub Stats
 
-![Jolaangg's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jolang2312&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jolang2312&layout=compact&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com/?user=jolang2312&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jolang2312&layout=compact&theme=radical&hide_border=true)
